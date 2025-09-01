@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Pessoal</title>
+    <link rel="stylesheet" href="css/stlye.css">
+    </head>
+<body>
+
+    <header class="menu-principal">
+        <nav>
+            <ul>
+                <li><a href="#sobre-mim">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-mim" class="secao-padrao">
+            <h2>Sobre Mim</h2>
+            <img src="imagem/WhatsApp Image 2025-09-01 at 16.43.54 - Copia.jpeg" alt="Minha foto" class="foto-perfil">
+            <p>Olá! Meu nome é Marcus, tenho 20 anos e atualmente estou estudando para me tornar um engenheiro de software,sou musico des do meus 12 anos de idade toco alguns instrumentos mas o melhor deles é o teclado e tambem eu canto na igreja, tenho por costume ler e ir a academia, e estudar durante o tempo livre
+                 </p>
+        </section>
+
+        <section id="formacao" class="secao-padrao">
+            <h2>Formação Educacional</h2>
+            <p>Estudei na fundação bradesco e sou formado lá pelo meu ensino medio, foi la que tive meu primeiro contato com tecnologia utilizando o portugol</p>
+        </section>
+
+        <section id="portfolio" class="secao-padrao">
+            <h2>Portfólio</h2>
+            <div class="projeto">
+                <h3>Api de podcast</h3>
+                <p>Esse projeto tem como objetivo fazer uma listagem de episodios de podcast e filtralos(esse filtro chama pelo nome dos podcast ex:flow,inteligencia ltda e entre outros...)</p>
+                <a href="https://github.com/Marcusmoriya/node-ts-webapi-without-frameworks-podcast-meneger" target="_blank">Ver Projeto</a>
+            </div>
+        </section>
+
+        <section id="contato" class="secao-padrao">
+            <h2>Contato</h2>
+            <form action="#" method="POST">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Marcus Vinicius Moriya Silva</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+/*
+Comentário: Define o box-sizing para facilitar o cálculo de larguras e paddings.
+*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+}
+
+/*
+Comentário: Estiliza o menu para que ele fique sempre visível no topo
+da tela.
+*/
+.menu-principal {
+    background-color: #333;
+    color: #fff;
+    position: fixed; /* Torna o menu fixo */
+    top: 0;
+    width: 100%;
+    padding: 1rem 0;
+    z-index: 1000; /* Garante que o menu fique acima de outros elementos */
+    text-align: center;
+}
+
+.menu-principal nav ul {
+    list-style: none; /* Remove os marcadores de lista */
+}
+
+.menu-principal nav ul li {
+    display: inline-block; /* Alinha os itens do menu horizontalmente */
+    margin: 0 15px;
+}
+
+.menu-principal nav ul li a {
+    color: #fff;
+    text-decoration: none; /* Remove o sublinhado dos links */
+    font-weight: bold;
+}
+
+/*
+Comentário: Estiliza as seções de conteúdo.
+*/
+.secao-padrao {
+    padding: 80px 20px 20px; /* Adiciona espaço para o menu fixo */
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+/*
+Comentário: Estiliza o formulário de contato.
+*/
+#contato form label,
+#contato form input,
+#contato form textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#contato form input,
+#contato form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#contato form button {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Comentário: Estiliza a imagem de perfil dentro da seção "Sobre Mim" */
+.foto-perfil {
+    width: 150px;       
+    height: 150px;      
+    border-radius: 50%; 
+    object-fit: cover;  
+    display: block;     
+    margin: 0 auto 20px auto; 
+    border: 3px solid #333; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
